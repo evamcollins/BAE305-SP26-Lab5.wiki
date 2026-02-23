@@ -159,6 +159,39 @@ The datasheet states VCE(sat) can be up to 1.2 V. Our measured value (0.011 V) i
 
 ---
 
+## Graphs – LED Control Using Transistor
+
+### 1. Base Current (IB) vs. VT6
+
+*(Insert Graph 1 Here)*
+
+![IB vs VT6](insert_graph_here.png)
+
+---
+
+### 2. Collector Current (IC) vs. VT6
+
+*(Insert Graph 2 Here)*
+
+![IC vs VT6](insert_graph_here.png)
+
+---
+
+### 3. Gain (IC / IB) vs. VT6
+
+*(Insert Graph 3 Here)*
+
+![Gain vs VT6](insert_graph_here.png)
+
+---
+
+### 4. VCE vs. VT6
+
+*(Insert Graph 4 Here)*
+
+![VCE vs VT6](insert_graph_here.png)
+
+---
 ### Collector Current (IC)
 
 Using R1 = 268.9Ω:
@@ -224,6 +257,39 @@ As base voltage increased, collector current increased, LED brightness increased
 
 ---
 
+## Graphs – Motor Control Using Transistor
+
+### 1. Base Current (IB) vs. VT6
+
+*(Insert Graph 5 Here)*
+
+![IB vs VT6 - Motor](insert_graph_here.png)
+
+---
+
+### 2. Collector Current (IC) vs. VT6
+
+*(Insert Graph 6 Here)*
+
+![IC vs VT6 - Motor](insert_graph_here.png)
+
+---
+
+### 3. Gain (IC / IB) vs. VT6
+
+*(Insert Graph 7 Here)*
+
+![Gain vs VT6 - Motor](insert_graph_here.png)
+
+---
+
+### 4. VCE vs. VT6
+
+*(Insert Graph 8 Here)*
+
+![VCE vs VT6 - Motor](insert_graph_here.png)
+
+---
 ### Collector Current (Motor Current)
 
 Fast setting:
