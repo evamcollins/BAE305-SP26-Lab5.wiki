@@ -125,25 +125,6 @@ IB ≈ 4.36 mA
 
 ---
 
-## Discussion Question 1  
-**How does the current through the LED compare between circuits 1 and 2?**
-
-The LED current in both circuits was nearly the same (about 8.4 mA). This shows that the transistor did not significantly change the LED current when properly biased in saturation. The transistor acted like a closed switch.
-
----
-
-## Discussion Question 2  
-
-**Measured VCE when LED is ON:**
-
-```
-VCE = 0.011 V
-```
-
-The datasheet states VCE(sat) can be up to 1.2 V. Our measured value (0.011 V) is much smaller. This indicates the transistor was fully saturated and acting almost like a short circuit between collector and emitter.
-
----
-
 # Part 1 – LED Control with Potentiometer (Figure 5)
 
 ---
@@ -300,46 +281,71 @@ IC = 0.216/2.4
 IC = 0.09 A  
 IC ≈ 90 mA
 ```
-
----
-
-## Discussion Question 3  
-
-**What is VCE at Fast motor?**
-
-```
-VCE = 0.077 V
-```
-
-This is small and indicates saturation. It is slightly larger than the LED case but still very small.
-
----
-
-## Discussion Question 4  
-
-**Motor Current at Fast setting:**
-
-```
-≈ 90 mA
-```
-
-LED circuit current was approximately:
-
-```
-≈ 8.4 mA
-```
-
-The motor requires much more current than the LED.
-
-The switch is rated for 200 mA at 30V. Since the motor draws 90 mA, the switch could technically support it. However, using the transistor is safer and prevents excessive current from passing directly through the switch. The transistor also allows current control using the potentiometer.
-
 ---
 
 # Discussion
 
-From this lab, we learned how a transistor can act as a switch and as a current amplifier. In the LED circuit, the transistor operated in saturation and behaved like a closed switch with a very small voltage drop. In the potentiometer circuit, increasing base voltage increased base current, which increased collector current and LED brightness.
+## Discussion Question 1  
+**How does the current through the LED compare between circuits 1 and 2?**
 
-In the motor circuit, we observed that much larger collector currents were possible compared to the LED. The transistor allowed a small base current to control a much larger motor current. The measured VCE values confirmed when the transistor was in saturation versus the active region.
+In Circuit 1 (LED directly connected to the switch), the LED current was approximately:
+
+I ≈ 8.48 mA  
+
+In Circuit 2 (LED driven through the transistor), the LED current was approximately:
+
+I ≈ 8.45 mA  
+
+The currents are nearly identical. This shows that when the transistor is in saturation, it behaves like a closed switch with a very small voltage drop. The transistor did not significantly change the LED current compared to the direct-switch circuit.
+
+---
+
+## Discussion Question 2  
+**How does the measured VCE compare to the datasheet value? Are we operating in saturation?**
+
+The measured voltage drop across the transistor when the LED was on was:
+
+VCE ≈ 0.011 V  
+
+The datasheet lists a possible maximum saturation voltage of up to 1.2 V. Our measured value is much smaller than that maximum. Since VCE is very close to zero, the transistor was operating in the saturation region. In saturation, the transistor behaves almost like a short circuit between collector and emitter.
+
+---
+
+## Discussion Question 3  
+**What is the voltage drop (VCE) across the transistor when the motor is in the Fast setting? How does this compare to the LED circuit?**
+
+For the motor at the Fast setting:
+
+VCE ≈ 0.077 V  
+
+This value is still small and indicates the transistor is in saturation. It is slightly higher than the LED circuit case (0.011 V), but still very low. The increase is expected because the motor draws much more current than the LED.
+
+---
+
+## Discussion Question 4  
+**How much current is going through the motor in the Fast setting? How does this compare to the LED circuit? Could the switch support the motor directly?**
+
+Motor current at the Fast setting was approximately:
+
+IC ≈ 90 mA  
+
+The LED circuit current was approximately:
+
+IC ≈ 8.4 mA  
+
+The motor requires significantly more current than the LED (over 10 times more). The switch is rated for up to 200 mA at 30 V, so it could technically support the 90 mA motor current. However, using the transistor is preferred because:
+
+- It protects the switch from high current  
+- It allows current control using the potentiometer  
+- It allows a small base current to control a much larger collector current  
+
+---
+
+## What We Learned From the Results
+
+From this lab, we learned how a BJT transistor can operate both as a switch and as a current control device. When the transistor is saturated, it behaves like a closed switch with a very small VCE. When the base current is adjusted using the potentiometer, the collector current changes accordingly, which controls LED brightness or motor speed.
+
+We also observed that a small base current can control a much larger collector current. This demonstrates current amplification and explains why transistors are used in switching and motor control applications.
 
 ---
 
