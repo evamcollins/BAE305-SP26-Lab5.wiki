@@ -1,7 +1,7 @@
 # Lab 5 – Switch and Control: Transistors  
 
 **Group Members:** Bailey DiOrio, Eva Collins  
-**Date Submitted:** __________  
+**Date Submitted:** March 1st, 2026
 
 ---
 
