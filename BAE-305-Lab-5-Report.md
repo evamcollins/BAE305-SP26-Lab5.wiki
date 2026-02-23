@@ -273,6 +273,34 @@ As base voltage increased, collector current increased, LED brightness increased
 # Part 2 – Motor Driving Circuit
 
 ---
+## Procedure – Part 2: Motor Driving Circuit
+
+1. Rebuilt the transistor circuit, replacing the LED load with the DC motor.
+2. Replaced R1 with the 2.4Ω measured resistor as specified.
+3. Connected:
+   - Motor between 5V supply and collector.
+   - Emitter to ground.
+   - Base through R2 (985Ω) to the potentiometer output (T6).
+4. Connected the 1kΩ potentiometer between 5V and ground.
+   - The wiper (middle pin) was connected to T6 (base input).
+5. Slowly adjusted the potentiometer while observing:
+   - Motor speed
+   - Voltage at T2 (motor supply node)
+6. Recorded measurements at:
+   - Slow motor (just beginning to rotate)
+   - Two midpoint values
+   - Fast motor (maximum steady speed)
+7. For each case, measured:
+   - T2
+   - T3 (VCE)
+   - T5 (VBE)
+   - T6 (base input voltage)
+8. Calculated:
+   - Motor current (IC) using R1
+   - Base current (IB) using R2
+   - Gain (IC / IB)
+
+This part demonstrated how a small base current controls a much larger motor current, and how transistor saturation affects voltage drop and power delivery to the motor.
 
 ### Table 5 – Measured Values
 
