@@ -1,1 +1,284 @@
-Welcome to the BAE305-SP26-Lab5 wiki!
+# Lab 5 – Switch and Control: Transistors  
+
+**Group Members:** Bailey DiOrio, Eva Collins  
+**Date Submitted:** __________  
+
+---
+
+# Introduction
+
+The purpose of this lab was to learn how diodes and bipolar junction transistors (BJTs) operate in practical circuits. In this lab, the TIP31C transistor was used as a switch and as a current control device. 
+
+We compared circuits where an LED was driven directly by a switch versus through a transistor. We then used a potentiometer to vary base current and observe how collector current, gain, and voltage drop across the transistor changed. Finally, the transistor was used to control a DC motor to observe current amplification in a higher-power application.
+
+---
+
+# Methods
+
+## Equipment and Components
+
+- Digital Multimeter  
+- DC Power Supply (5V)  
+- Resistors: 270Ω, 1kΩ, 2.2Ω  
+- LED  
+- Sliding switch  
+- Electric motor  
+- NTE125 diode  
+- 1kΩ potentiometer  
+- TIP31C transistor  
+
+---
+
+# Part 1 – LED Driving Circuits  
+
+---
+
+## Table 1 – Measured Resistor Values
+
+| Resistor (Nominal) | Actual Value (Ω) |
+|--------------------|------------------|
+| 270Ω               | 268.9Ω           |
+| 1kΩ                | 985Ω             |
+| 2.2Ω               | 2.4Ω             |
+
+---
+
+## Circuit 1 – LED Directly Connected to Switch  
+
+### Table 2 – Measured Voltages
+
+| Test Point | Switch ON (V) | Switch OFF (V) |
+|------------|---------------|----------------|
+| T2         | 2.720         | 4.999          |
+| T3         | 0.000         | 2.794          |
+| T1         | 5.000         | 5.000          |
+
+---
+
+### Voltage Across Components (Switch ON)
+
+Voltage across R1:
+
+```
+VR1 = T1 - T2  
+VR1 = 5.000 - 2.720  
+VR1 = 2.280 V
+```
+
+Current through LED (using R1 only):
+
+```
+I = VR1 / R  
+I = 2.280 / 268.9  
+I = 0.00848 A  
+I ≈ 8.48 mA
+```
+
+When the switch is OFF, current ≈ 0 A.
+
+---
+
+## Circuit 2 – LED Driven by Transistor (Figure 4)
+
+### Table 3 – Measured Voltages
+
+| Test Point | Switch ON (V) | Switch OFF (V) |
+|------------|---------------|----------------|
+| T2         | 2.728         | 4.979          |
+| T3 (VCE)   | 0.011         | 2.790          |
+| T5 (VBE)   | 0.686         | 0.002          |
+| T6         | 4.985         | 0.002          |
+
+---
+
+### Current Calculations (Switch ON)
+
+Voltage across R1:
+
+```
+VR1 = 5.000 - 2.728  
+VR1 = 2.272 V
+```
+
+Collector Current (IC):
+
+```
+IC = 2.272 / 268.9  
+IC = 0.00845 A  
+IC ≈ 8.45 mA
+```
+
+Voltage across R2 (base resistor):
+
+```
+VR2 = 4.985 - 0.686  
+VR2 = 4.299 V
+```
+
+Base Current (IB):
+
+```
+IB = 4.299 / 985  
+IB = 0.00436 A  
+IB ≈ 4.36 mA
+```
+
+---
+
+## Discussion Question 1  
+**How does the current through the LED compare between circuits 1 and 2?**
+
+The LED current in both circuits was nearly the same (about 8.4 mA). This shows that the transistor did not significantly change the LED current when properly biased in saturation. The transistor acted like a closed switch.
+
+---
+
+## Discussion Question 2  
+
+**Measured VCE when LED is ON:**
+
+```
+VCE = 0.011 V
+```
+
+The datasheet states VCE(sat) can be up to 1.2 V. Our measured value (0.011 V) is much smaller. This indicates the transistor was fully saturated and acting almost like a short circuit between collector and emitter.
+
+---
+
+# Part 1 – LED Control with Potentiometer (Figure 5)
+
+---
+
+### Table 4 – Measured Values
+
+| Test Point | Dim | Mid 1 | Mid 2 | Bright |
+|------------|------|--------|--------|--------|
+| T2         | 4.970 | 4.662 | 3.530 | 2.756 |
+| T3 (VCE)   | 2.592 | 2.135 | 0.877 | 0.043 |
+| T5 (VBE)   | 0.462 | 0.559 | 0.598 | 0.621 |
+| T6         | 0.462 | 0.572 | 0.651 | 1.011 |
+
+---
+
+### Collector Current (IC)
+
+Using R1 = 268.9Ω:
+
+Dim:
+```
+IC = (5 - 4.970)/268.9  
+IC = 0.00011 A  
+IC ≈ 0.11 mA
+```
+
+Bright:
+```
+IC = (5 - 2.756)/268.9  
+IC = 0.00835 A  
+IC ≈ 8.35 mA
+```
+
+---
+
+### Base Current (IB)
+
+Using R2 = 985Ω:
+
+Dim:
+```
+IB = (0.462 - 0.462)/985 ≈ 0 A
+```
+
+Bright:
+```
+IB = (1.011 - 0.621)/985  
+IB = 0.000396 A  
+IB ≈ 0.40 mA
+```
+
+---
+
+### Gain (IC / IB)
+
+Bright:
+```
+Gain ≈ 8.35 mA / 0.40 mA  
+Gain ≈ 20.9
+```
+
+As base voltage increased, collector current increased, LED brightness increased, VCE decreased, and gain stabilized once saturation was reached.
+
+---
+
+# Part 2 – Motor Driving Circuit
+
+---
+
+### Table 5 – Measured Values
+
+| Test Point | Slow | Mid 1 | Mid 2 | Fast |
+|------------|-------|--------|--------|-------|
+| T2         | 4.850 | 4.789 | 4.792 | 4.784 |
+| T3 (VCE)   | 3.333 | 0.376 | 0.102 | 0.077 |
+| T5 (VBE)   | 0.642 | 0.665 | 0.686 | 0.705 |
+| T6         | 1.040 | 1.305 | 2.642 | 4.952 |
+
+---
+
+### Collector Current (Motor Current)
+
+Fast setting:
+
+```
+IC = (5 - 4.784)/2.4  
+IC = 0.216/2.4  
+IC = 0.09 A  
+IC ≈ 90 mA
+```
+
+---
+
+## Discussion Question 3  
+
+**What is VCE at Fast motor?**
+
+```
+VCE = 0.077 V
+```
+
+This is small and indicates saturation. It is slightly larger than the LED case but still very small.
+
+---
+
+## Discussion Question 4  
+
+**Motor Current at Fast setting:**
+
+```
+≈ 90 mA
+```
+
+LED circuit current was approximately:
+
+```
+≈ 8.4 mA
+```
+
+The motor requires much more current than the LED.
+
+The switch is rated for 200 mA at 30V. Since the motor draws 90 mA, the switch could technically support it. However, using the transistor is safer and prevents excessive current from passing directly through the switch. The transistor also allows current control using the potentiometer.
+
+---
+
+# Discussion
+
+From this lab, we learned how a transistor can act as a switch and as a current amplifier. In the LED circuit, the transistor operated in saturation and behaved like a closed switch with a very small voltage drop. In the potentiometer circuit, increasing base voltage increased base current, which increased collector current and LED brightness.
+
+In the motor circuit, we observed that much larger collector currents were possible compared to the LED. The transistor allowed a small base current to control a much larger motor current. The measured VCE values confirmed when the transistor was in saturation versus the active region.
+
+---
+
+# Conclusion
+
+This lab demonstrated how BJTs operate as switches and as current control devices. We learned how to calculate base current, collector current, gain, and voltage drops using measured values.
+
+The most important result was observing how a small base current can control a much larger collector current. This is why transistors are useful in switching and motor control applications. The experiment reinforced how theoretical calculations and real measured values compare in practical circuits.
