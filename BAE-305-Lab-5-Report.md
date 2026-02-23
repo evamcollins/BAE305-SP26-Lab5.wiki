@@ -32,7 +32,54 @@ We compared circuits where an LED was driven directly by a switch versus through
 # Part 1 – LED Driving Circuits  
 
 ---
+## Procedure – Part 1: LED Driving Circuits
 
+### Circuit 1 – LED Directly Connected to Switch
+
+1. Measured the actual resistance values of the 270Ω, 1kΩ, and 2.2Ω resistors using a digital multimeter and recorded them in Table 1.
+2. Built the circuit shown in Figure 3:
+   - Connected the 5V supply to one terminal of the sliding switch.
+   - Connected the other terminal of the switch to resistor R1 (268.9Ω).
+   - Connected R1 in series with the LED.
+   - Connected the cathode of the LED to ground.
+3. Verified all polarities before applying power.
+4. With the switch ON and OFF, measured voltages at:
+   - T1 (5V supply)
+   - T2 (node between resistor and LED)
+   - T3 (ground side of LED)
+5. Measured all voltages with respect to ground (T4).
+6. Calculated the voltage across R1 using:
+   
+   VR1 = T1 − T2
+
+7. Used Ohm’s Law to calculate LED current:
+
+   I = VR1 / R1
+
+This allowed us to determine the current through the LED without using the LED voltage drop directly.
+
+---
+
+### Circuit 2 – LED Driven by Transistor (Fixed Base Current)
+
+1. Built the circuit shown in Figure 4 using the TIP31C transistor:
+   - Connected collector to the LED and resistor (same LED series path as Circuit 1).
+   - Connected emitter to ground.
+   - Connected base through a 1kΩ resistor (R2 = 985Ω measured) to the switch.
+   - Connected the switch to 5V.
+2. Verified transistor pinout (Emitter, Base, Collector) before wiring.
+3. Applied 5V power.
+4. Measured voltages at:
+   - T2 (LED node)
+   - T3 (Collector–Emitter voltage, VCE)
+   - T5 (Base–Emitter voltage, VBE)
+   - T6 (base input voltage)
+5. Calculated:
+   - Collector current (IC) using R1
+   - Base current (IB) using R2
+   - Gain using IC / IB
+
+This circuit allowed us to compare LED current when driven through a transistor versus directly from a switch.
 ## Table 1 – Measured Resistor Values
 
 | Resistor (Nominal) | Actual Value (Ω) |
