@@ -1,7 +1,7 @@
 # Lab 5 – Switch and Control: Transistors  
 
 **Group Members:** Bailey DiOrio, Eva Collins  
-**Date Submitted:** March 1st, 2026
+**Date Submitted:** March 2nd, 2026
 
 ---
 
@@ -29,32 +29,24 @@ We compared circuits where an LED was driven directly by a switch versus through
 
 ---
 
-# Part 1 – LED Driving Circuits  
-
----
-## Procedure – Part 1: LED Driving Circuits
+## Part 1 – LED Driving Circuits  
 
 ### Circuit 1 – LED Directly Connected to Switch
 
 1. Measured the actual resistance values of the 270Ω, 1kΩ, and 2.2Ω resistors using a digital multimeter and recorded them in Table 1.
 2. Built the circuit shown in Figure 3:
-   - Connected the 5V supply to one terminal of the sliding switch.
-   - Connected the other terminal of the switch to resistor R1 (268.9Ω).
-   - Connected R1 in series with the LED.
-   - Connected the cathode of the LED to ground.
+   - Connected R1 (268.9Ω) in series with an LED and switch
 3. Verified all polarities before applying power.
-4. With the switch ON and OFF, measured voltages at:
-   - T1 (5V supply)
-   - T2 (node between resistor and LED)
-   - T3 (ground side of LED)
-5. Measured all voltages with respect to ground (T4).
-6. Calculated the voltage across R1 using:
-   
-   VR1 = T1 − T2
-
-7. Used Ohm’s Law to calculate LED current:
-
-   I = VR1 / R1
+4. With the switch ON and OFF, measured voltages (with respect to ground) at:
+   - T1 (between 5V and R1)
+   - T2 (between resistor and LED)
+   - T3 (between LED and Switch)
+5. Calculated the voltage across components using: 
+   - VR1 = T1 − T2 
+   - VLED = T2 - T3 
+   - VS1 = T3 - T4
+6. Used Ohm’s Law to calculate the current through the LED:
+   - I = VR1 / R1
 
 This allowed us to determine the current through the LED without using the LED voltage drop directly.
 
@@ -69,65 +61,106 @@ This allowed us to determine the current through the LED without using the LED v
    - Connected the switch to 5V.
 2. Verified transistor pinout (Emitter, Base, Collector) before wiring.
 3. Applied 5V power.
-4. Measured voltages at:
-   - T2 (LED node)
+4. Measured voltages (with respect to ground) at:
+   - T2 (between R1 and LED)
    - T3 (Collector–Emitter voltage, VCE)
    - T5 (Base–Emitter voltage, VBE)
    - T6 (base input voltage)
-5. Calculated:
+5. Calculated Voltage across (using same method as circuit 1)
+5. Calculated (Ohm's Law as well):
+   - Collector current (IC) using R1
+   - Base current (IB) using R2
+
+This circuit allowed us to compare LED current when driven through a transistor versus directly from a switch.
+
+---
+
+### Circuit 3 - Controlling an LED using a transistor
+
+1. Built same circuit as used in Circuit 2
+   - Switched out switch with 1kΩ potentiometer
+2. Measured voltages (with respect to ground) at:
+   - T2 (between R1 and LED)
+   - T3 (Collector–Emitter voltage, VCE)
+   - T5 (Base–Emitter voltage, VBE)
+   - T6 (base input voltage)
+3. Calculated voltages through components (same method as circuits 1&2)
+4. Calculated (Ohm's Law):
    - Collector current (IC) using R1
    - Base current (IB) using R2
    - Gain using IC / IB
+---
 
-This circuit allowed us to compare LED current when driven through a transistor versus directly from a switch.
-## Table 1 – Measured Resistor Values
+## Part 2 – Motor Driving Circuit
+
+1. Rebuilt the circuit 3, replacing the LED load with the motor.
+2. Replaced R1 with the 2.4Ω measured resistor as specified.
+3. Slowly adjusted the potentiometer while observing:
+   - Motor speed
+   - Voltage at T2
+4. Recorded measurements at:
+   - Slow motor (just beginning to rotate)
+   - Two midpoint values
+   - Fast motor (maximum steady speed)
+5. For each case, measured:
+   - T2
+   - T3 (VCE)
+   - T5 (VBE)
+   - T6 (base input voltage)
+6. Calculated voltage across components (using same method from Part 1)
+7. Calculated (Ohm's Law):
+   - Motor current (IC) using R1
+   - Base current (IB) using R2
+   - Gain (IC / IB)
+
+This part demonstrated how a small base current controls a much larger motor current, and how transistor saturation affects voltage drop and power delivery to the motor.
+
+---
+
+# Results
+---
+### Table 1 – Measured Resistor Values
 
 | Resistor (Nominal) | Actual Value (Ω) |
 |--------------------|------------------|
 | 270Ω               | 268.9Ω           |
 | 1kΩ                | 985Ω             |
 | 2.2Ω               | 2.4Ω             |
-
 ---
 
-## Circuit 1 – LED Directly Connected to Switch  
+## Part 1 - Circuit 1 (LED Directly Connected to Switch) Results
 
-### Table 2 – Measured Voltages
+<img width="300" height="200" alt="IMG_7323" src="https://github.com/user-attachments/assets/a402d9a6-1937-41b8-bf3c-d2875a9a130a" />
+
+
+
+
+<img width="300" height="200" alt="IMG_7324" src="https://github.com/user-attachments/assets/38d16a55-1a91-473d-a10b-93ff09c1a43a" />
+
+
+_Figure 1 & 2: Circuit 1 Schematic and Constructed Circuit_
+
+### Table 2 – Measured and Calculated* Voltages/Current
+_*Calculated using equations in methods section_
 
 | Test Point | Switch ON (V) | Switch OFF (V) |
 |------------|---------------|----------------|
-| T2         | 2.720         | 4.999          |
+| T2         | 2.721         | 4.992          |
 | T3         | 0.000         | 2.794          |
-| T1         | 5.000         | 5.000          |
+| T1         | 4.989         | 4.987          |
+| **Component**  | **Switch ON (V)** | **Switch OFF (V)** |
+| R1         | 2.268         | 0.005          |
+| LED1       | 2.721         | 2.198          |
+| S1         | 0.000         | 2.794          |
+| **Component**  | **Switch ON (mA**)| **Switch OFF (mA)**|
+| LED 1      | 8.434         | 0              |
 
 ---
 
-### Voltage Across Components (Switch ON)
+## Part 1 Circuit 2 – LED Driven by Transistor (Figure 4)
 
-Voltage across R1:
-
-```
-VR1 = T1 - T2  
-VR1 = 5.000 - 2.720  
-VR1 = 2.280 V
-```
-
-Current through LED (using R1 only):
-
-```
-I = VR1 / R  
-I = 2.280 / 268.9  
-I = 0.00848 A  
-I ≈ 8.48 mA
-```
-
-When the switch is OFF, current ≈ 0 A.
-
----
-
-## Circuit 2 – LED Driven by Transistor (Figure 4)
-
-### Table 3 – Measured Voltages
+### Table 3 – Measured and Calculated* Voltages/Currents
+_*Calculated using equations in methods section_
 
 | Test Point | Switch ON (V) | Switch OFF (V) |
 |------------|---------------|----------------|
@@ -135,55 +168,34 @@ When the switch is OFF, current ≈ 0 A.
 | T3 (VCE)   | 0.011         | 2.790          |
 | T5 (VBE)   | 0.686         | 0.002          |
 | T6         | 4.985         | 0.002          |
+| **Component** | **Switch ON (V)** | **Switch OFF (V)** |
+| R1         | 2.251         | 0.000          |
+| LED1       | 2.717         | 2.189          |
+| R2         | 4.299         | 0.000          |
+| S1         | 0.000         | 4.983          |
+| **Component** | **Switch ON (mA)** | **Switch OFF (mA)** |
+| LED1 (Ic)     | 8.371         | 0.000          |
+| R2 (Ib)       | 4.299         | 0.000          |
 
 ---
-
-### Current Calculations (Switch ON)
-
-Voltage across R1:
-
-```
-VR1 = 5.000 - 2.728  
-VR1 = 2.272 V
-```
-
-Collector Current (IC):
-
-```
-IC = 2.272 / 268.9  
-IC = 0.00845 A  
-IC ≈ 8.45 mA
-```
-
-Voltage across R2 (base resistor):
-
-```
-VR2 = 4.985 - 0.686  
-VR2 = 4.299 V
-```
-
-Base Current (IB):
-
-```
-IB = 4.299 / 985  
-IB = 0.00436 A  
-IB ≈ 4.36 mA
-```
-
----
-
-# Part 1 – LED Control with Potentiometer (Figure 5)
-
----
+## Part 1 Circuit 3 (Controlling an LED using a transistor) Results
 
 ### Table 4 – Measured Values
 
-| Test Point | Dim | Mid 1 | Mid 2 | Bright |
-|------------|------|--------|--------|--------|
+| Test Point | Dim (V)| Mid 1 (V) | Mid 2 (V) | Bright (V) |
+|------------|--------|-----------|-----------|------------|
 | T2         | 4.970 | 4.662 | 3.530 | 2.756 |
 | T3 (VCE)   | 2.592 | 2.135 | 0.877 | 0.043 |
 | T5 (VBE)   | 0.462 | 0.559 | 0.598 | 0.621 |
 | T6         | 0.462 | 0.572 | 0.651 | 1.011 |
+| **Component** | **Dim (V)** | **Mid 1 (V)** | **Mid 2 (V)** | **Bright (V)** |
+| R1         | 0.015 | 0.323 | 1.455 | 2.229 |
+| LED1       | 2.378  | 2.527 | 2.660 | 2.713 |
+| R2         | 0.000  | 0.013 | 0.053 | 0.390 |
+| **Component** | **Dim (mA)** | **Mid 1 (mA)** | **Mid 2 (mA)** | **Bright (mA)** |
+| LED1 (Ic)     | 8.843 | 9.398 | 9.892 | 10.089 |
+| R2 (Ib)       | 0.000 | 0.013 | 0.053 | 0.390 |
+| Gain (Ic/Ib)  | 0.000 | 772.92 | 286.64 | 25.87 |
 
 ---
 
@@ -220,87 +232,8 @@ IB ≈ 4.36 mA
 ![VCE vs VT6](insert_graph_here.png)
 
 ---
-### Collector Current (IC)
 
-Using R1 = 268.9Ω:
-
-Dim:
-```
-IC = (5 - 4.970)/268.9  
-IC = 0.00011 A  
-IC ≈ 0.11 mA
-```
-
-Bright:
-```
-IC = (5 - 2.756)/268.9  
-IC = 0.00835 A  
-IC ≈ 8.35 mA
-```
-
----
-
-### Base Current (IB)
-
-Using R2 = 985Ω:
-
-Dim:
-```
-IB = (0.462 - 0.462)/985 ≈ 0 A
-```
-
-Bright:
-```
-IB = (1.011 - 0.621)/985  
-IB = 0.000396 A  
-IB ≈ 0.40 mA
-```
-
----
-
-### Gain (IC / IB)
-
-Bright:
-```
-Gain ≈ 8.35 mA / 0.40 mA  
-Gain ≈ 20.9
-```
-
-As base voltage increased, collector current increased, LED brightness increased, VCE decreased, and gain stabilized once saturation was reached.
-
----
-
-# Part 2 – Motor Driving Circuit
-
----
-## Procedure – Part 2: Motor Driving Circuit
-
-1. Rebuilt the transistor circuit, replacing the LED load with the DC motor.
-2. Replaced R1 with the 2.4Ω measured resistor as specified.
-3. Connected:
-   - Motor between 5V supply and collector.
-   - Emitter to ground.
-   - Base through R2 (985Ω) to the potentiometer output (T6).
-4. Connected the 1kΩ potentiometer between 5V and ground.
-   - The wiper (middle pin) was connected to T6 (base input).
-5. Slowly adjusted the potentiometer while observing:
-   - Motor speed
-   - Voltage at T2 (motor supply node)
-6. Recorded measurements at:
-   - Slow motor (just beginning to rotate)
-   - Two midpoint values
-   - Fast motor (maximum steady speed)
-7. For each case, measured:
-   - T2
-   - T3 (VCE)
-   - T5 (VBE)
-   - T6 (base input voltage)
-8. Calculated:
-   - Motor current (IC) using R1
-   - Base current (IB) using R2
-   - Gain (IC / IB)
-
-This part demonstrated how a small base current controls a much larger motor current, and how transistor saturation affects voltage drop and power delivery to the motor.
+## Part 2 (Motor Driving Circuit) Results
 
 ### Table 5 – Measured Values
 
@@ -310,6 +243,15 @@ This part demonstrated how a small base current controls a much larger motor cur
 | T3 (VCE)   | 3.333 | 0.376 | 0.102 | 0.077 |
 | T5 (VBE)   | 0.642 | 0.665 | 0.686 | 0.705 |
 | T6         | 1.040 | 1.305 | 2.642 | 4.952 |
+| **Component** | **Slow (V)** | **Mid 1 (V)** | **Mid 2 (V)** | **Fast (V)** |
+| R1         | 0.135  | 0.196 | 0.193 | 0.0145 |
+| M1         | 1.517  | 4.413 | 4.690 | 4.707  |
+| R2         | 0.368  | 0.640 | 1.956 | 4.247  |
+| **Component** | **Slow (mA)** | **Mid 1 (mA)** | **Mid 2 (mA)** | **Fast (mA)** |
+| M1 (Ic)       | 0.690 | 2.005 | 2.132 | 2.140 |
+| R2 (Ib)       | 1.517 | 4.413 | 4.690 | 4.707 |
+| Gain (Ic/Ib)  | 0.455 | 0.454 | 0.445 | 0.455 |
+
 
 ---
 
@@ -346,17 +288,6 @@ This part demonstrated how a small base current controls a much larger motor cur
 ![VCE vs VT6 - Motor](insert_graph_here.png)
 
 ---
-### Collector Current (Motor Current)
-
-Fast setting:
-
-```
-IC = (5 - 4.784)/2.4  
-IC = 0.216/2.4  
-IC = 0.09 A  
-IC ≈ 90 mA
-```
----
 
 # Discussion
 
@@ -365,13 +296,13 @@ IC ≈ 90 mA
 
 In Circuit 1 (LED directly connected to the switch), the LED current was approximately:
 
-I ≈ 8.48 mA  
+I ≈ 8.43 mA  
 
 In Circuit 2 (LED driven through the transistor), the LED current was approximately:
 
-I ≈ 8.45 mA  
+I ≈ 8.37 mA  
 
-The currents are nearly identical. This shows that when the transistor is in saturation, it behaves like a closed switch with a very small voltage drop. The transistor did not significantly change the LED current compared to the direct-switch circuit.
+The current values are very close to each other. This shows that when the transistor is in saturation, it behaves like a closed switch with a very small voltage drop. The transistor did not significantly change the LED current compared to the direct-switch circuit.
 
 ---
 
@@ -402,17 +333,15 @@ This value is still small and indicates the transistor is in saturation. It is s
 
 Motor current at the Fast setting was approximately:
 
-IC ≈ 90 mA  
+IC ≈ 2.14 mA  
 
 The LED circuit current was approximately:
 
 IC ≈ 8.4 mA  
 
-The motor requires significantly more current than the LED (over 10 times more). The switch is rated for up to 200 mA at 30 V, so it could technically support the 90 mA motor current. However, using the transistor is preferred because:
+The LED circuit therefore drew significantly more current than the motor circuit in this experiment. Since the switch is rated for up to 200 mA at 30 V, both 2.14 mA and 8.4 mA are far below the maximum current rating. Therefore, the switch could safely support either load directly without exceeding its current limit. Under these measured conditions, the transistor would not be strictly required for current-handling capability.
 
-- It protects the switch from high current  
-- It allows current control using the potentiometer  
-- It allows a small base current to control a much larger collector current  
+However, in practical applications, motors often draw much larger currents. In those cases, a transistor would still be required to safely handle higher current and to protect control circuitry. The transistor also allows amplification and controlled switching from low-current signals, which is a major advantage in electronic control systems.
 
 ---
 
