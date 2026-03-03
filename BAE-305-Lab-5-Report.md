@@ -130,12 +130,9 @@ This part demonstrated how a small base current controls a much larger motor cur
 
 ## Part 1 - Circuit 1 (LED Directly Connected to Switch) Results
 
-<img width="300" height="200" alt="IMG_7323" src="https://github.com/user-attachments/assets/a402d9a6-1937-41b8-bf3c-d2875a9a130a" />
+<img width="250" height="400" alt="Screenshot 2026-03-02 211831" src="https://github.com/user-attachments/assets/b8ba7bef-9c9f-4fed-9f03-2ad7a72e5df3" />
 
-
-
-
-<img width="300" height="200" alt="IMG_7324" src="https://github.com/user-attachments/assets/38d16a55-1a91-473d-a10b-93ff09c1a43a" />
+<img width="300" height="300" alt="Circuit 1" src="https://github.com/user-attachments/assets/8b27c933-0798-47e3-8e10-14cbb500539c" />
 
 
 _Figure 1 & 2: Circuit 1 Schematic and Constructed Circuit_
@@ -155,9 +152,20 @@ _*Calculated using equations in methods section_
 | **Component**  | **Switch ON (mA**)| **Switch OFF (mA)**|
 | LED 1      | 8.434         | 0              |
 
+<img width="250" height="250" alt="Lab 6 circuit 1 ex 2" src="https://github.com/user-attachments/assets/c739858e-ba26-4251-912d-18a5e45a7d78" />
+<img width="250" height="250" alt="Lab 6 circuit 1 ex 1" src="https://github.com/user-attachments/assets/0c0c0b85-f36d-452d-9a9b-b4699b00524a" />
+
+_Figures 3 & 4: Examples of how we measured voltages_
+
 ---
 
 ## Part 1 Circuit 2 – LED Driven by Transistor (Figure 4)
+
+<img width="250" height="350" alt="Screenshot 2026-03-02 211841" src="https://github.com/user-attachments/assets/a1dbd2d4-db02-49c9-b584-982154df7b39" />
+<img width="250" height="250" alt="Circuit 2" src="https://github.com/user-attachments/assets/fdf0fa5a-c930-4ff7-aa5f-613671f13a84" />
+
+
+Figures 5 & 6: Circuit Schematic and Constructed Circuit for Circuit 2
 
 ### Table 3 – Measured and Calculated* Voltages/Currents
 _*Calculated using equations in methods section_
@@ -179,8 +187,15 @@ _*Calculated using equations in methods section_
 
 ---
 ## Part 1 Circuit 3 (Controlling an LED using a transistor) Results
+<img width="250" height="350" alt="Screenshot 2026-03-02 211848" src="https://github.com/user-attachments/assets/6a151973-ba9a-443e-81bd-6e2ca8310b34" />
+<img width="250" height="250" alt="lab 6 cir 3" src="https://github.com/user-attachments/assets/dc3bef76-7fa7-458f-92c9-f1b85db510f3" />
 
-### Table 4 – Measured Values
+
+_Figures 7 & 8: Circuit Schematic and Constructed Circuit for Circuit 3_
+
+### Table 4 – Measured/Calculated Values for circuit 3
+_*Calculated using equations in methods section_
+
 
 | Test Point | Dim (V)| Mid 1 (V) | Mid 2 (V) | Bright (V) |
 |------------|--------|-----------|-----------|------------|
@@ -197,6 +212,10 @@ _*Calculated using equations in methods section_
 | R2 (Ib)       | 0.000 | 0.013 | 0.053 | 0.390 |
 | Gain (Ic/Ib)  | 0.000 | 772.92 | 286.64 | 25.87 |
 
+<img width="250" height="250" alt="Lab 6 cir 3 ex 2" src="https://github.com/user-attachments/assets/1e91eb66-e61c-4292-900d-5364b5b4ca6c" />
+<img width="250" height="250" alt="Lab 6 cir 3 ex 1" src="https://github.com/user-attachments/assets/a8da2237-9496-48d7-9251-c7f6906db09d" />
+
+_Figures 9 & 10: Examples of Voltage Measurements for Circuit 3_
 ---
 
 ## Graphs – LED Control Using Transistor
@@ -235,7 +254,13 @@ _*Calculated using equations in methods section_
 
 ## Part 2 (Motor Driving Circuit) Results
 
-### Table 5 – Measured Values
+<img width="250" height="350" alt="Screenshot 2026-03-02 211856" src="https://github.com/user-attachments/assets/ab6cfc6e-5206-40ac-a835-9207af715521" />
+<img width="250" height="250" alt="cir 4" src="https://github.com/user-attachments/assets/00d6d828-8adf-4a34-9598-2468ac9ed7f1" />
+
+
+Figures 15 & 16: Circuit Schematic and Constructed Circuit for Part 4
+
+### Table 5 – Measured/Calculated Values for Part 2
 
 | Test Point | Slow | Mid 1 | Mid 2 | Fast |
 |------------|-------|--------|--------|-------|
@@ -252,7 +277,11 @@ _*Calculated using equations in methods section_
 | R2 (Ib)       | 1.517 | 4.413 | 4.690 | 4.707 |
 | Gain (Ic/Ib)  | 0.455 | 0.454 | 0.445 | 0.455 |
 
+<img width="250" height="250" alt="lab 6 cir 4 ex 1" src="https://github.com/user-attachments/assets/f12e2ad6-fdf5-4da8-8d19-dd49aa50426d" />
+<img width="250" height="250" alt="lab 6 cir 4 ex 2" src="https://github.com/user-attachments/assets/5bb59614-f900-4430-884e-3341d885f150" />
 
+
+Figures 17 & 18: Examples of Voltage Measurements for Part 2
 ---
 
 ## Graphs – Motor Control Using Transistor
