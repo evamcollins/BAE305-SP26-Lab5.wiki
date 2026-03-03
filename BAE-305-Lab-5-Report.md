@@ -165,7 +165,7 @@ _Figures 3 & 4: Examples of how we measured voltages_
 <img width="250" height="250" alt="Circuit 2" src="https://github.com/user-attachments/assets/fdf0fa5a-c930-4ff7-aa5f-613671f13a84" />
 
 
-Figures 5 & 6: Circuit Schematic and Constructed Circuit for Circuit 2
+_Figures 5 & 6: Circuit Schematic and Constructed Circuit for Circuit 2_
 
 ### Table 3 – Measured and Calculated* Voltages/Currents
 _*Calculated using equations in methods section_
@@ -215,40 +215,42 @@ _*Calculated using equations in methods section_
 <img width="250" height="250" alt="Lab 6 cir 3 ex 2" src="https://github.com/user-attachments/assets/1e91eb66-e61c-4292-900d-5364b5b4ca6c" />
 <img width="250" height="250" alt="Lab 6 cir 3 ex 1" src="https://github.com/user-attachments/assets/a8da2237-9496-48d7-9251-c7f6906db09d" />
 
+
 _Figures 9 & 10: Examples of Voltage Measurements for Circuit 3_
+
 ---
 
 ## Graphs – LED Control Using Transistor
 
 ### 1. Base Current (IB) vs. VT6
 
-*(Insert Graph 1 Here)*
+<img width="400" height="200" alt="Screenshot 2026-03-02 220506" src="https://github.com/user-attachments/assets/3f9d7aff-b980-42bd-9358-f69b6d1f5a55" />
 
-![IB vs VT6](insert_graph_here.png)
+_Figure 11: Base Current (IB) vs. VT6_
 
 ---
 
 ### 2. Collector Current (IC) vs. VT6
 
-*(Insert Graph 2 Here)*
+<img width="400" height="200" alt="Screenshot 2026-03-02 220457" src="https://github.com/user-attachments/assets/fe17732e-f98e-4b41-a8e2-eeddf46daa9b" />
 
-![IC vs VT6](insert_graph_here.png)
+_Figure 12: Collector Current (IC) vs. VT6_
 
 ---
 
 ### 3. Gain (IC / IB) vs. VT6
 
-*(Insert Graph 3 Here)*
+<img width="400" height="200" alt="Screenshot 2026-03-02 220516" src="https://github.com/user-attachments/assets/827b24b3-6c8f-48eb-a079-8330bdcafc79" />
 
-![Gain vs VT6](insert_graph_here.png)
+_Figure 13: Gain (IC / IB) vs. VT6_
 
 ---
 
 ### 4. VCE vs. VT6
 
-*(Insert Graph 4 Here)*
+<img width="400" height="200" alt="Screenshot 2026-03-02 220522" src="https://github.com/user-attachments/assets/ef774812-84a5-460f-acef-3b8dc52efd77" />
 
-![VCE vs VT6](insert_graph_here.png)
+_Figure 14: VCE vs. VT6_
 
 ---
 
@@ -257,8 +259,7 @@ _Figures 9 & 10: Examples of Voltage Measurements for Circuit 3_
 <img width="250" height="350" alt="Screenshot 2026-03-02 211856" src="https://github.com/user-attachments/assets/ab6cfc6e-5206-40ac-a835-9207af715521" />
 <img width="250" height="250" alt="cir 4" src="https://github.com/user-attachments/assets/00d6d828-8adf-4a34-9598-2468ac9ed7f1" />
 
-
-Figures 15 & 16: Circuit Schematic and Constructed Circuit for Part 4
+_Figures 15 & 16: Circuit Schematic and Constructed Circuit for Part 4_
 
 ### Table 5 – Measured/Calculated Values for Part 2
 
@@ -280,41 +281,41 @@ Figures 15 & 16: Circuit Schematic and Constructed Circuit for Part 4
 <img width="250" height="250" alt="lab 6 cir 4 ex 1" src="https://github.com/user-attachments/assets/f12e2ad6-fdf5-4da8-8d19-dd49aa50426d" />
 <img width="250" height="250" alt="lab 6 cir 4 ex 2" src="https://github.com/user-attachments/assets/5bb59614-f900-4430-884e-3341d885f150" />
 
+_Figures 17 & 18: Examples of Voltage Measurements for Part 2_
 
-Figures 17 & 18: Examples of Voltage Measurements for Part 2
 ---
 
 ## Graphs – Motor Control Using Transistor
 
 ### 1. Base Current (IB) vs. VT6
 
-*(Insert Graph 5 Here)*
+<img width="400" height="200" alt="Screenshot 2026-03-02 220531" src="https://github.com/user-attachments/assets/3252a5d9-54b5-4a65-8f01-c30d892def32" />
 
-![IB vs VT6 - Motor](insert_graph_here.png)
+_Figure 19: Base Current (IB) vs. VT6_
 
 ---
 
 ### 2. Collector Current (IC) vs. VT6
 
-*(Insert Graph 6 Here)*
+<img width="400" height="200" alt="Screenshot 2026-03-02 220538" src="https://github.com/user-attachments/assets/ae0a8a7f-0854-4d1c-9809-397315c913cd" />
 
-![IC vs VT6 - Motor](insert_graph_here.png)
+_Figure 20: Collector Current (IC) vs. VT6_
 
 ---
 
 ### 3. Gain (IC / IB) vs. VT6
 
-*(Insert Graph 7 Here)*
+<img width="400" height="200" alt="Screenshot 2026-03-02 220548" src="https://github.com/user-attachments/assets/407e8f30-63f1-4687-8ede-9c3aac0cfa7c" />
 
-![Gain vs VT6 - Motor](insert_graph_here.png)
+_Figure 21: Gain (IC / IB) vs. VT6_
 
 ---
 
 ### 4. VCE vs. VT6
 
-*(Insert Graph 8 Here)*
+<img width="400" height="200" alt="Screenshot 2026-03-02 220557" src="https://github.com/user-attachments/assets/3423b25d-94f4-4820-a42a-5d06114c8e31" />
 
-![VCE vs VT6 - Motor](insert_graph_here.png)
+_Figure 22: VCE vs. VT6_
 
 ---
 
